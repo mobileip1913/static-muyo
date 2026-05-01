@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta_title">MUYO — 香氛与器物精选</title>
+  <meta name="description" data-i18n="meta_desc" content="Incense & Smoke · Scented Malas · Crystal Talismans · Sacred Wood — 线下顾问与个性化推荐。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">muyo<span class="logo-dot">.</span></a>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <button type="button" class="nav-toggle" data-i18n-aria="nav_menu" aria-expanded="false"></button>
+      </div>
+      <nav class="main-nav" data-i18n-aria="nav_aria_main">
+        <a href="categories/incense.html" class="nav-cat">
+          <span class="strip-icon strip-icon--nav" data-icon="incense" aria-hidden="true"></span>
+          <span data-i18n="nav_incense">Incense &amp; Smoke</span>
+        </a>
+        <a href="categories/malas.html" class="nav-cat">
+          <span class="strip-icon strip-icon--nav" data-icon="mala" aria-hidden="true"></span>
+          <span data-i18n="nav_malas">Scented Malas</span>
+        </a>
+        <a href="categories/crystal.html" class="nav-cat">
+          <span class="strip-icon strip-icon--nav" data-icon="crystal" aria-hidden="true"></span>
+          <span data-i18n="nav_crystal">Crystal Talismans</span>
+        </a>
+        <a href="categories/wood.html" class="nav-cat">
+          <span class="strip-icon strip-icon--nav" data-icon="wood" aria-hidden="true"></span>
+          <span data-i18n="nav_wood">Sacred Wood</span>
+        </a>
+        <a href="#story" class="nav-muted" data-i18n="nav_story">品牌故事</a>
+        <a href="https://secai-dru.pages.dev/" class="nav-cta" target="_blank" rel="noopener" data-i18n="nav_quiz">先择推荐</a>
+        <a href="#contact" class="nav-muted" data-i18n="nav_contact">联系顾问</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Curated Ritual · 仪式精选</p>
+        <h1><span data-i18n="hero_h1a">以香、珠、石与木</span><br /><span data-i18n="hero_h1b">构筑日常里的静谧角落</span></h1>
+        <p class="lead" data-i18n="hero_lead">独立站风格陈列：每个系列 4–5 款代表单品，含图、名与长描述。购买与配色建议请通过文末顾问通道线下沟通。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="categories/incense.html" data-i18n="hero_btn_series">浏览系列</a>
+          <a class="btn btn-ghost" href="https://secai-dru.pages.dev/" target="_blank" rel="noopener" data-i18n="hero_btn_quiz">8 题先择测试</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card">
+          <img
+            class="hero-card-img"
+            src="assets/logo/英文logo.png"
+            alt="MUYO"
+            width="1200"
+            height="1500"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="incense" class="section category-block">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <h2 data-i18n="sec_incense_title">Incense &amp; Smoke</h2>
+            <p data-i18n="sec_incense_p">线香、塔香与烟供器皿。独立站常见写法：强调产地、香调层次与使用场景。</p>
+          </div>
+          <a class="section-more" href="categories/incense.html" data-i18n="sec_more">进入系列页 · 列表展示</a>
+        </header>
+        <div class="product-grid" data-category="incense"></div>
+      </div>
+    </section>
+
+    <section id="malas" class="section category-block section-alt">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <h2 data-i18n="sec_malas_title">Scented Malas</h2>
+            <p data-i18n="sec_malas_p">浸香木珠与配珠设计。文案侧重珠径、香型持久度与佩戴/持念场景。</p>
+          </div>
+          <a class="section-more" href="categories/malas.html" data-i18n="sec_more">进入系列页 · 列表展示</a>
+        </header>
+        <div class="product-grid" data-category="malas"></div>
+      </div>
+    </section>
+
+    <section id="crystal" class="section category-block">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <h2 data-i18n="sec_crystal_title">Crystal Talismans</h2>
+            <p data-i18n="sec_crystal_p">小件水晶与寓意组合。参考 DTC 品牌：材质证书话术、养护提示、礼盒选项。</p>
+          </div>
+          <a class="section-more" href="categories/crystal.html" data-i18n="sec_more">进入系列页 · 列表展示</a>
+        </header>
+        <div class="product-grid" data-category="crystal"></div>
+      </div>
+    </section>
+
+    <section id="wood" class="section category-block section-alt">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <h2 data-i18n="sec_wood_title">Sacred Wood</h2>
+            <p data-i18n="sec_wood_p">老山檀、沉香片与雕刻件。突出树龄、油脂线与醇化年份等「可感知」细节。</p>
+          </div>
+          <a class="section-more" href="categories/wood.html" data-i18n="sec_more">进入系列页 · 列表展示</a>
+        </header>
+        <div class="product-grid" data-category="wood"></div>
+      </div>
+    </section>
+
+    <section id="story" class="section story-section">
+      <div class="container story-grid">
+        <div class="story-text">
+          <h2 data-i18n="story_h2">品牌故事</h2>
+          <p class="story-lead" data-i18n="story_lead">MUYO 从「木与幽」的谐音出发，想把东方香事里那些不好用三句话说清的耐心，放进可触摸的器物与可重复的仪式里。</p>
+          <p data-i18n="story_p">我们不追求一次性爆款，更在意香灰落下的弧度、珠串在手腕上的重量，以及一块水晶在午后光线里的折射。所有上架款均由顾问实拍与试香记录；若你正在装修茶角、佛堂或只是一张书桌，欢迎告诉我们空间尺寸与偏好，我们会给出陈列与选品建议。</p>
+          <ul class="story-points">
+            <li data-i18n="story_li1">小批量到货 · 实拍图与批次说明</li>
+            <li data-i18n="story_li2">支持礼盒与贺卡定制（线下确认）</li>
+            <li data-i18n="story_li3">跨国寄送前会确认海关与植物检疫要求</li>
+          </ul>
+        </div>
+        <div class="story-aside">
+          <blockquote data-i18n="story_quote">「好闻的东西，应该配得上你反复打开盒盖的那一下。」</blockquote>
+          <p class="cite" data-i18n="story_cite">— MUYO 选品手记</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div>
+          <h2 data-i18n="contact_h2">线下顾问 · 购买与定制</h2>
+          <p data-i18n="contact_p">静态站不设购物车：若你想确认库存、合并发货或海外地址，请通过以下方式联系（可替换为你的真实账号）。</p>
+          <div class="contact-chips">
+            <a class="chip" href="https://wa.me/8613800138000" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="chip" href="https://t.me/your_muyo_handle" target="_blank" rel="noopener">Telegram</a>
+            <a class="chip" href="mailto:hello@muyo.cc">Email</a>
+          </div>
+          <p class="fine-print" data-i18n="contact_fine">请将 wa.me 号码、Telegram 用户名与邮箱改成你的实际信息。</p>
+        </div>
+        <div class="qr-card">
+          <p class="qr-label" data-i18n="qr_label">微信 / LINE 等二维码</p>
+          <div class="qr-placeholder" role="img" aria-label="QR">
+            <span data-i18n="qr_placeholder">替换为二维码图片 assets/images/qr.png</span>
+          </div>
+          <p class="fine-print" data-i18n="qr_fine">将二维码图片保存为 assets/images/qr.png。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>muyo.</strong>
+        <p data-i18n="footer_tag">静态演示站 · 非 WordPress 运行时</p>
+      </div>
+      <div class="footer-links">
+        <a href="categories/incense.html" data-i18n="footer_series">系列</a>
+        <a href="#story" data-i18n="footer_story">故事</a>
+        <a href="https://secai-dru.pages.dev/" target="_blank" rel="noopener" data-i18n="footer_quiz">先择</a>
+        <a href="#contact" data-i18n="footer_contact">联系</a>
+      </div>
+      <p class="copyright" data-i18n="footer_copy">© MUYO 演示 · 可自由改文案与图片</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/product-lang.js"></script>
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

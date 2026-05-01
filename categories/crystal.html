@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="cat_meta_title_crystal">Crystal Talismans — 系列列表 | MUYO</title>
+  <meta name="description" data-i18n="cat_meta_desc_crystal" content="水晶与寓意组合 — MUYO 静态演示列表页。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="page-category">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">muyo<span class="logo-dot">.</span></a>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <button type="button" class="nav-toggle" data-i18n-aria="nav_menu" aria-expanded="false"></button>
+      </div>
+      <nav class="main-nav" data-i18n-aria="nav_aria_main">
+        <a href="incense.html" class="nav-cat">
+          <span class="strip-icon strip-icon--nav" data-icon="incense" aria-hidden="true"></span>
+          <span data-i18n="nav_incense">Incense &amp; Smoke</span>
+        </a>
+        <a href="malas.html" class="nav-cat">
+          <span class="strip-icon strip-icon--nav" data-icon="mala" aria-hidden="true"></span>
+          <span data-i18n="nav_malas">Scented Malas</span>
+        </a>
+        <a href="crystal.html" class="nav-cat is-active" aria-current="page">
+          <span class="strip-icon strip-icon--nav" data-icon="crystal" aria-hidden="true"></span>
+          <span data-i18n="nav_crystal">Crystal Talismans</span>
+        </a>
+        <a href="wood.html" class="nav-cat">
+          <span class="strip-icon strip-icon--nav" data-icon="wood" aria-hidden="true"></span>
+          <span data-i18n="nav_wood">Sacred Wood</span>
+        </a>
+        <a href="../index.html#story" class="nav-muted" data-i18n="nav_story">品牌故事</a>
+        <a href="https://secai-dru.pages.dev/" class="nav-cta" target="_blank" rel="noopener" data-i18n="nav_quiz">先择推荐</a>
+        <a href="../index.html#contact" class="nav-muted" data-i18n="nav_contact">联系顾问</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <nav class="breadcrumb" data-i18n-aria="breadcrumb_aria">
+      <a href="../index.html" data-i18n="cat_breadcrumb_home">首页</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page" data-i18n="nav_crystal">Crystal Talismans</span>
+    </nav>
+  </div>
+
+  <section class="category-hero">
+    <div class="container">
+      <h1 data-i18n="sec_crystal_title">Crystal Talismans</h1>
+      <p class="category-intro" data-i18n="cat_intro_crystal">水晶与寓意组合的列表页。独立站常在此放「材质说明」「养护」折叠面板，静态站可用 details/summary 实现。</p>
+      <p class="listing-meta">
+        <span data-i18n="cat_listing_pre">本系列共 </span><span class="js-product-count" data-category="crystal">0</span><span data-i18n="cat_listing_after"> 款展示商品（示意数据）。</span>
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="product-grid product-grid--listing" data-category="crystal"></div>
+    </div>
+  </main>
+
+  <section class="listing-cta section-alt">
+    <div class="container">
+      <a class="btn btn-primary" href="../index.html#contact" data-i18n="cat_cta_contact">咨询库存与购买</a>
+      <a class="btn btn-ghost" href="https://secai-dru.pages.dev/" target="_blank" rel="noopener" data-i18n="cat_cta_quiz">先做先择测试</a>
+      <a class="btn btn-ghost" href="../index.html" data-i18n="cat_cta_home">返回首页</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>muyo.</strong>
+        <p data-i18n="cat_footer_note">系列列表页 · 静态演示</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html" data-i18n="cat_breadcrumb_home">首页</a>
+        <a href="../index.html#story" data-i18n="footer_story">故事</a>
+        <a href="https://secai-dru.pages.dev/" target="_blank" rel="noopener" data-i18n="footer_quiz">先择</a>
+        <a href="../index.html#contact" data-i18n="footer_contact">联系</a>
+      </div>
+      <p class="copyright" data-i18n="footer_copy">© MUYO 演示 · 可自由改文案与图片</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/product-lang.js"></script>
+  <script src="../assets/js/products-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
