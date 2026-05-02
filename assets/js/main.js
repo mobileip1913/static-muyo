@@ -1,7 +1,4 @@
-/**
- * MUYO static boutique — product data & UI
- * 先择 / 香氛测评（Cloudflare Pages）
- */
+/** 木羽集 MUYO — 商品目录与展示 */
 const QUIZ_URL = "https://secai-dru.pages.dev/";
 
 function getCatalog() {
@@ -14,7 +11,7 @@ function escapeHtml(s) {
   return d.innerHTML;
 }
 
-/** 编码路径中的中文、空格与 &，便于本地与静态服务器正确加载 */
+/** 编码路径中的中文、空格与 &，保证资源 URL 正确 */
 function encodePath(relPath) {
   return relPath
     .split("/")
@@ -23,12 +20,7 @@ function encodePath(relPath) {
     .join("/");
 }
 
-/**
- * 本地商品图路径：纯前端、无后端。
- * - 首页（index.html）：用 product/...（相对当前目录）。
- * - 栏目页（categories/*.html）：用 ../product/... 回到站点根下的 product。
- * 这样在 file:// 双击打开，或丢到任意静态空间（OSS / GitHub Pages / CDN）均可，不依赖 Node、不强制本地起 serve。
- */
+/** 商品图相对路径：首页为 product/...，系列页为 ../product/... */
 function imageUrl(imgPath) {
   if (!imgPath) return "";
   if (/^https?:\/\//i.test(imgPath)) return imgPath;
@@ -60,13 +52,14 @@ function pickProductCopy(p, catKey, idx) {
 }
 
 function renderProducts() {
-  let notice = "能量饰品，纯手工定制，请联系客服";
+  let notice = "能量水晶与定制款请联系顾问确认工期与库存";
   if (typeof window.muyoT === "function") {
     notice = window.muyoT("energy_notice");
   } else {
     const L = muyoActiveLang();
-    if (L === "en") notice = "Energy pieces · handmade to order · contact us";
-    else if (L === "de") notice = "Energiestücke · handgefertigt auf Anfrage · bitte kontaktieren";
+    if (L === "en") notice = "Energy crystals & bespoke pieces—contact us for timing & availability";
+    else if (L === "de")
+      notice = "Energie-Kristalle & Maßanfertigung—bitte Lieferzeit & Verfügbarkeit erfragen";
   }
 
   document.querySelectorAll(".product-grid[data-category]").forEach((grid) => {

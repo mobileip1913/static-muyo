@@ -1,13 +1,13 @@
-/* MUYO static boutique — independent-store aesthetic */
+/* MUYO 木羽集 — brand palette: warm paper, wood tone, quiet ink */
 :root {
-  --bg: #faf8f5;
-  --bg-alt: #f3efe8;
-  --surface: #ffffff;
-  --ink: #1a1816;
-  --muted: #5c5854;
-  --accent: #8b6914;
-  --accent-soft: #c4a35a;
-  --line: #e8e4dc;
+  --bg: #f8f5f0;
+  --bg-alt: #f0ebe3;
+  --surface: #fffcf7;
+  --ink: #171514;
+  --muted: #5a5652;
+  --accent: #6b4a32;
+  --accent-soft: #a08058;
+  --line: #e6e0d6;
   --radius: 12px;
   --radius-lg: 20px;
   --shadow: 0 18px 40px rgba(26, 24, 22, 0.08);
@@ -62,7 +62,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(250, 248, 245, 0.92);
+  background: rgba(248, 245, 240, 0.92);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -70,8 +70,8 @@ a:hover {
 .header-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: flex-start;
+  gap: clamp(0.65rem, 1.8vw, 1.15rem);
   padding: 0.85rem 0;
 }
 
@@ -79,6 +79,7 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  flex-shrink: 0;
 }
 
 .lang-switch {
@@ -111,10 +112,15 @@ a:hover {
 
 .logo {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.35rem;
+  font-weight: 600;
+  font-size: 1.22rem;
   color: var(--ink);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .logo:hover {
@@ -122,17 +128,40 @@ a:hover {
   color: var(--accent);
 }
 
-.logo-dot {
-  color: var(--accent-soft);
+.logo-sep {
+  opacity: 0.4;
+  font-weight: 400;
+  padding: 0 0.12em;
+}
+
+.logo-muyo {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 0.95em;
 }
 
 .main-nav {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 0.35rem 1.1rem;
+  justify-content: flex-end;
+  gap: 0.28rem 0.7rem;
   font-size: 0.88rem;
   font-weight: 500;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+@media (min-width: 901px) {
+  .main-nav {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .main-nav::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 .main-nav a {
@@ -189,19 +218,44 @@ a:hover {
   cursor: pointer;
 }
 
+@media (min-width: 901px) and (max-width: 1220px) {
+  .main-nav {
+    font-size: 0.8rem;
+    gap: 0.22rem 0.48rem;
+  }
+
+  .main-nav .strip-icon--nav {
+    width: 22px;
+    height: 22px;
+  }
+
+  .nav-cta {
+    padding: 0.28rem 0.55rem;
+    font-size: 0.78rem;
+  }
+}
+
 @media (max-width: 900px) {
+  .header-inner {
+    justify-content: space-between;
+  }
+
   .nav-toggle {
     display: block;
   }
 
   .main-nav {
+    flex: none;
     display: none;
+    overflow: visible;
     position: absolute;
     left: 0;
     right: 0;
     top: 100%;
     flex-direction: column;
     align-items: stretch;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
     padding: 1rem 4vw 1.25rem;
     background: var(--surface);
     border-bottom: 1px solid var(--line);
@@ -383,18 +437,6 @@ a:hover {
 
 .section-head--row > div {
   flex: 1 1 280px;
-}
-
-.section-more {
-  flex-shrink: 0;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--accent);
-  white-space: nowrap;
-}
-
-.section-more:hover {
-  text-decoration: underline;
 }
 
 /* Category listing page */
@@ -647,7 +689,7 @@ a:hover {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 280px;
+  grid-template-columns: 1fr minmax(min(100%, 460px), 520px);
   gap: 2.5rem;
   align-items: start;
 }
@@ -656,6 +698,19 @@ a:hover {
   .contact-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.contact-qr-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  justify-content: flex-start;
+}
+
+.contact-qr-row .qr-card {
+  flex: 1 1 200px;
+  min-width: 180px;
+  max-width: 240px;
 }
 
 .contact-chips {
@@ -694,24 +749,17 @@ a:hover {
   font-size: 0.9rem;
 }
 
-.qr-placeholder {
-  aspect-ratio: 1;
+.qr-img {
+  display: block;
+  width: 100%;
   max-width: 200px;
+  height: auto;
+  aspect-ratio: 1;
   margin: 0 auto;
-  border: 2px dashed var(--line);
+  object-fit: contain;
   border-radius: var(--radius);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-size: 0.8rem;
-  color: var(--muted);
-  line-height: 1.4;
-  background: var(--bg);
-}
-
-.qr-placeholder small {
-  font-size: 0.7rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
 }
 
 .fine-print {
@@ -734,6 +782,14 @@ a:hover {
   gap: 1rem;
   justify-content: space-between;
   align-items: center;
+}
+
+.footer-inner strong {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  display: block;
+  color: var(--ink);
 }
 
 .footer-inner p {

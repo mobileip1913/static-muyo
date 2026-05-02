@@ -1,5 +1,5 @@
 /**
- * 商品数据 — 图片路径相对于静态站根目录（与 index.html 同级）
+ * 商品数据 — 图片路径相对网站根目录（与 index.html 同级）
  * 含空格与中文路径由 main.js 内 encodePath 编码
  */
 window.PRODUCTS = {
@@ -88,7 +88,7 @@ window.PRODUCTS = {
     {
       name: "月光石扁珠 · 腕间柔光",
       tag: "Crystal Talismans · 蓝光挑选",
-      desc: "扁珠接触皮肤面积大，适合展示月光石游彩；推荐短视频侧光拍摄以呈现蓝光。可定制手围与隔珠金属色，和你独立站的「轻柔能量」叙事一致。",
+      desc: "扁珠接触皮肤面积大，适合展示月光石游彩；推荐短视频侧光拍摄以呈现蓝光。可定制手围与隔珠金属色，与 MUYO「轻柔能量」的叙事一致。",
       foot: "避免与硬物同盒摩擦",
       img: "product/Crystal Talismans/4/绘蛙-任务241612411.webp",
     },
